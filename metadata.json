@@ -1,0 +1,8 @@
+{
+  "name": "Smart Crop Simulator",
+  "description": "A responsive, farmer-friendly crop simulation platform that provides personalized crop suggestions, yield predictions, and complete cultivation schedules based on farmer inputs.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
